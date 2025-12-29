@@ -1,0 +1,94 @@
+meta {
+  name: pdfDinamico
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://localhost:8000/api/invoices/generate/pdf
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "order_date": "September 04, 2025",
+    "order_number": "W1351042737",
+    "location": {
+      "name": "Apple Pioneer Place",
+      "address": "450 SW Yamhill Street",
+      "city_state_zip": "PORTLAND OR 97204-2007",
+      "country": "United States"
+    },
+    "customer": {
+      "name": "Geraldine Eva Flores Flores",
+      "address": "3410 SE Stott Cir Troutdale OR 97060-2559",
+      "country": "United States",
+      "customer_number": "900007"
+    },
+    "products": [
+      {
+        "name": "IPAD MINI 8.3 WIFI 128GB PURPLE - USA",
+        "product_number": "MXN93LL/A",
+        "serial_number": "L9FHJMXD66",
+        "item_price": 499.0,
+        "quantity_ordered": 1,
+        "quantity_fulfilled": 1,
+        "extended_price": 499.0
+      },
+      {
+        "name": "APPLE PENCIL PRO-AME",
+        "product_number": "MX2D3AM/A",
+        "serial_number": "D9D257714C",
+        "item_price": 129.0,
+        "quantity_ordered": 1,
+        "quantity_fulfilled": 1,
+        "extended_price": 129.0
+      },
+      {
+        "name": "APPLE PENCIL PRO-AME",
+        "product_number": "MX2D3AM/A",
+        "serial_number": "D9D257714C",
+        "item_price": 129.0,
+        "quantity_ordered": 1,
+        "quantity_fulfilled": 1,
+        "extended_price": 129.0
+      },
+      {
+        "name": "APPLE PENCIL PRO-AME",
+        "product_number": "MX2D3AM/A",
+        "serial_number": "D9D257714C",
+        "item_price": 129.0,
+        "quantity_ordered": 1,
+        "quantity_fulfilled": 1,
+        "extended_price": 129.0
+      },
+      {
+        "name": "APPLE PENCIL PRO-AME",
+        "product_number": "MX2D3AM/A",
+        "serial_number": "D9D257714C",
+        "item_price": 129.0,
+        "quantity_ordered": 1,
+        "quantity_fulfilled": 1,
+        "extended_price": 129.0
+      }
+    ],
+    "payment": {
+      "sales_tax": 0.0,
+      "amount_due": 0.0,
+      "card_type": "Visa",
+      "card_last_four": "8722",
+      "charged_amount": 628.0
+    },
+    "invoice_info": {
+      "invoice_number": "MA85377130",
+      "invoice_date": "September 04, 2025",
+      "terms": "Credit Card"
+    }
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

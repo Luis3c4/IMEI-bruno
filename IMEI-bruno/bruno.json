@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "IMEI",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

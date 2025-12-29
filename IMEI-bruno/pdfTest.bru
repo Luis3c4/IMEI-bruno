@@ -1,0 +1,20 @@
+meta {
+  name: pdfTest
+  type: http
+  seq: 5
+}
+
+get {
+  url: http://localhost:8000/api/invoices/test/pdf?preview=true
+  body: none
+  auth: inherit
+}
+
+params:query {
+  preview: true
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,16 @@
+meta {
+  name: servicios
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://localhost:8000/api/devices/services
+  body: json
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,20 @@
+meta {
+  name: consultar-balance
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:5000/api/consultar
+  body: json
+  auth: inherit
+}
+
+body:form-urlencoded {
+  apikey: i10dJCd36NuUJPn0IXDtppP6pJ4QxceotdojqF957uAJ6LB6ElCCs8ebX0mm
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
