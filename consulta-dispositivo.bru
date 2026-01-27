@@ -1,0 +1,23 @@
+meta {
+  name: consulta-dispositivo
+  type: http
+  seq: 10
+}
+
+post {
+  url: http://localhost:8000/api/devices/consultar
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "input_value":"SCV7MHT4TRW",
+    "service_id":"219"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

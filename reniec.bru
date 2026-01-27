@@ -1,0 +1,20 @@
+meta {
+  name: reniec
+  type: http
+  seq: 11
+}
+
+get {
+  url: http://localhost:8000/api/reniec/dni?numero=75751677
+  body: none
+  auth: inherit
+}
+
+params:query {
+  numero: 75751677
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
