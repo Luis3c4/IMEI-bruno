@@ -1,75 +1,68 @@
 meta {
   name: pdfDinamico
   type: http
-  seq: 6
+  seq: 5
 }
 
 post {
   url: http://localhost:8000/api/invoices/generate/pdf
   body: json
-  auth: inherit
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJFUzI1NiIsImtpZCI6ImI4MTI2OWYxLTIxZDgtNGYyZS1iNzE5LWMyMjQwYTg0MGQ5MCIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjU0MzIxL2F1dGgvdjEiLCJzdWIiOiI2OTdkNzE2OS1lZGNjLTQ3NjUtYTMzOS1jMjdmMDVkZjk1ODQiLCJhdWQiOiJhdXRoZW50aWNhdGVkIiwiZXhwIjoxNzg1ODU3NDIzLCJpYXQiOjE3ODU4NTM4MjMsImVtYWlsIjoibHVpc2Nob3F1ZWFjb3N0dXBhQGdtYWlsLmNvbSIsInBob25lIjoiIiwiYXBwX21ldGFkYXRhIjp7InByb3ZpZGVyIjoiZW1haWwiLCJwcm92aWRlcnMiOlsiZW1haWwiXX0sInVzZXJfbWV0YWRhdGEiOnsiZW1haWwiOiJsdWlzY2hvcXVlYWNvc3R1cGFAZ21haWwuY29tIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsIm5hbWUiOiJsdWlzIGVucmlxdWUiLCJwaG9uZV92ZXJpZmllZCI6ZmFsc2UsInN1YiI6IjY5N2Q3MTY5LWVkY2MtNDc2NS1hMzM5LWMyN2YwNWRmOTU4NCJ9LCJyb2xlIjoiYXV0aGVudGljYXRlZCIsImFhbCI6ImFhbDEiLCJhbXIiOlt7Im1ldGhvZCI6InBhc3N3b3JkIiwidGltZXN0YW1wIjoxNzg1ODUzODIzfV0sInNlc3Npb25faWQiOiIxNTM1MGJlOS00ODk5LTQzNjAtYWM3OS0wNzViNGU4MmM5YjMiLCJpc19hbm9ueW1vdXMiOmZhbHNlfQ.BEPwA4pwVw20CWSXEs-tkdenY5RkZY8PX4x1AipH1dUWFBF5oMXkxm6m8seVHoosy86UMeJh2mpWobcMggPT7Q
 }
 
 body:json {
   {
     "order_date": "September 04, 2025",
-    "order_number": "W1351042737",
+    "order_number": "W1351042738",
     "customer": {
       "name": "Geraldine Eva Flores Flores",
-      "customer_number": "900007"
+      "dni": "12345678",
+      "phone": "+51 999 888 777"
     },
     "products": [
       {
-        "name": "IPAD MINI 8.3 WIFI 128GB PURPLE - USA",
-        "product_number": "MXN93LL/A",
-        "serial_number": "L9FHJMXD66",
-        "item_price": 499.0,
+        "product_id": 17,
+        "variant_id": 5,
+        "product_item_id": 17,
+        "name": "IPHONE 16 PRO 256GB NATURAL TITANIUM - USA",
+        "product_number": "MYMH3LL/A",
+        "item_price": 999.00,
         "quantity_ordered": 1,
         "quantity_fulfilled": 1,
-        "extended_price": 499.0
+        "extended_price": 999.00
       },
       {
+        "product_id": 2,
+        "product_item_id": null,
         "name": "APPLE PENCIL PRO-AME",
         "product_number": "MX2D3AM/A",
-        "serial_number": "D9D257714C",
-        "item_price": 129.0,
+        "item_price": 129.00,
         "quantity_ordered": 1,
         "quantity_fulfilled": 1,
-        "extended_price": 129.0
-      },
-      {
-        "name": "APPLE PENCIL PRO-AME",
-        "product_number": "MX2D3AM/A",
-        "serial_number": "D9D257714C",
-        "item_price": 129.0,
-        "quantity_ordered": 1,
-        "quantity_fulfilled": 1,
-        "extended_price": 129.0
-      },
-      {
-        "name": "APPLE PENCIL PRO-AME",
-        "product_number": "MX2D3AM/A",
-        "serial_number": "D9D257714C",
-        "item_price": 129.0,
-        "quantity_ordered": 1,
-        "quantity_fulfilled": 1,
-        "extended_price": 129.0
-      },
-      {
-        "name": "APPLE PENCIL PRO-AME",
-        "product_number": "MX2D3AM/A",
-        "serial_number": "D9D257714C",
-        "item_price": 129.0,
-        "quantity_ordered": 1,
-        "quantity_fulfilled": 1,
-        "extended_price": 129.0
+        "extended_price": 129.00
       }
     ],
     "invoice_info": {
-      "invoice_number": "MA85377130",
-      "invoice_date": "September 04, 2025"
+      "invoice_number": "MA85377137",
+      "invoice_date": "September 04, 2025",
+      "terms": "Credit Card"
+    },
+    "payment_info": {
+      "agencia": "OLVA",
+      "departamento": "Lima",
+      "provincia": "Lima",
+      "banco": "BCP",
+      "total": "1128.00",
+      "titular": "Juan Perez",
+      "numero_operacion": "123456789",
+      "fecha_transferencia": "04/09/2025"
     }
   }
+  
 }
 
 settings {

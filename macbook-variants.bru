@@ -1,0 +1,20 @@
+meta {
+  name: macbook-variants
+  type: http
+  seq: 15
+}
+
+get {
+  url: {{imei}}/products/macbook-variants?model=MacBook Air (15-inch M5)
+  body: none
+  auth: inherit
+}
+
+params:query {
+  model: MacBook Air (15-inch M5)
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

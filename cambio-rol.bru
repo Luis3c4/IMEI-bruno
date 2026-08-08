@@ -1,0 +1,26 @@
+meta {
+  name: cambio-rol
+  type: http
+  seq: 16
+}
+
+patch {
+  url: http://localhost:8000/api/admin/users/0fb35511-6bf7-4d4a-9e14-0baabbb3e353/role
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJFUzI1NiIsImtpZCI6ImI4MTI2OWYxLTIxZDgtNGYyZS1iNzE5LWMyMjQwYTg0MGQ5MCIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjU0MzIxL2F1dGgvdjEiLCJzdWIiOiI2OTdkNzE2OS1lZGNjLTQ3NjUtYTMzOS1jMjdmMDVkZjk1ODQiLCJhdWQiOiJhdXRoZW50aWNhdGVkIiwiZXhwIjoxNzc1MDg1MTk4LCJpYXQiOjE3NzUwODE1OTgsImVtYWlsIjoibHVpc2Nob3F1ZWFjb3N0dXBhQGdtYWlsLmNvbSIsInBob25lIjoiIiwiYXBwX21ldGFkYXRhIjp7InByb3ZpZGVyIjoiZW1haWwiLCJwcm92aWRlcnMiOlsiZW1haWwiXSwicm9sZSI6ImFkbWluIn0sInVzZXJfbWV0YWRhdGEiOnsiZW1haWwiOiJsdWlzY2hvcXVlYWNvc3R1cGFAZ21haWwuY29tIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsIm5hbWUiOiJsdWlzIGVucmlxdWUiLCJwaG9uZV92ZXJpZmllZCI6ZmFsc2UsInN1YiI6IjY5N2Q3MTY5LWVkY2MtNDc2NS1hMzM5LWMyN2YwNWRmOTU4NCJ9LCJyb2xlIjoiYXV0aGVudGljYXRlZCIsImFhbCI6ImFhbDEiLCJhbXIiOlt7Im1ldGhvZCI6InBhc3N3b3JkIiwidGltZXN0YW1wIjoxNzc1MDgxNTk4fV0sInNlc3Npb25faWQiOiI3YmVkMzExNS0xZTI0LTQwMmEtYjIxOC03MTYwNjRkYzM4ZTIiLCJpc19hbm9ueW1vdXMiOmZhbHNlfQ.dyxJM74V3DHWG-O1WAuixPOiF6DMz5Xn5IXKrMqwoQnkxTP468PTi5wf36uks5n-N24Fa52H1kJMYacyZpyXlg
+}
+
+body:json {
+  {
+    "role":"user"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
